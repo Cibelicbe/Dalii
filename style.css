@@ -1,0 +1,74 @@
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    font-family: 'Courier New', monospace; /* Fonte com estilo de máquina de escrever */
+    background-color: #f0f4f8; /* Fundo suave */
+    text-align: center;
+    color: #333;
+}
+
+.container {
+    background-color: #ffffff;
+    padding: 50px;
+    border-radius: 15px;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+    max-width: 600px;
+    width: 90%;
+}
+
+h1 {
+    font-size: 1.8em;
+    min-height: 3em; /* Garante que a caixa de texto não pule durante a digitação */
+    white-space: pre-wrap; /* Permite quebras de linha no texto */
+    border-right: 3px solid transparent; /* O cursor será animado aqui */
+    margin: 0 auto 40px;
+}
+
+/* Efeito do cursor piscando */
+.digitando {
+    border-right-color: #e91e63; /* Cor do cursor */
+    animation: piscar .7s infinite step-end;
+}
+
+@keyframes piscar {
+    from, to { border-right-color: transparent }
+    50% { border-right-color: #e91e63; }
+}
+
+.hidden {
+    display: none;
+}
+
+.botoes-container {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 30px;
+}
+
+button {
+    padding: 12px 30px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+    font-size: 1.1em;
+    transition: transform 0.2s;
+}
+
+#btn-sim {
+    background-color: #4caf50;
+    color: white;
+}
+
+#btn-nao {
+    background-color: #f44336;
+    color: white;
+}
+
+button:hover {
+    transform: scale(1.05);
+}
